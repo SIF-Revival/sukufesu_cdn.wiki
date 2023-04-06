@@ -17,7 +17,7 @@
     └── update
         └── [...]
 ```
-## Version Update structure path
+## Version Update structure path (`<os>/update`)
 ```
 .
 └── <version>
@@ -29,7 +29,7 @@
     ├── 6.zip
     └── info.json
 ```
-## Package Archives structure path
+## Package Archives structure path (`<os>/package`)
 ```
 .
 └── <version>
