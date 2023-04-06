@@ -1,4 +1,5 @@
 ## Main Path Struct
+```
 .
 ├── Android
 │   ├── package
@@ -10,9 +11,10 @@
     │   └── [...]
     └── update
         └── [...]
-
+```
 ----------------------------------
 ## Version Update structure path
+```
 .
 └── <version>
     ├── 1.zip
@@ -22,8 +24,10 @@
     ├── 5.zip
     ├── 6.zip
     └── info.json
+```
 ──────────────────────────────
 ## Package Archives structure path
+```
 .
 └── <version>
     └── <id>
@@ -40,7 +44,7 @@
         │   ├── [...].zip
         │   └── info.json
         └── info.json
-
+```
 ## Important Notes
 
 - `info.json` is an important file which is used by the server to retrieve the file size in order to be communicated to the game client
