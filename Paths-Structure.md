@@ -1,3 +1,8 @@
+## Important Notes
+
+- `info.json` is an important file which is used by the server to retrieve the file size in order to be communicated to the game client
+- Original game developers designed to use the very last zip file to contain the `config/server_info.json` (for updates) and `config/pkg_XXX_YYY.json` (for packages) in order to don't have any issues with not completed downloads.
+
 ## Main Path Struct
 ```
 .
@@ -12,7 +17,6 @@
     └── update
         └── [...]
 ```
-----------------------------------
 ## Version Update structure path
 ```
 .
@@ -25,7 +29,6 @@
     ├── 6.zip
     └── info.json
 ```
-──────────────────────────────
 ## Package Archives structure path
 ```
 .
@@ -45,7 +48,3 @@
         │   └── info.json
         └── info.json
 ```
-## Important Notes
-
-- `info.json` is an important file which is used by the server to retrieve the file size in order to be communicated to the game client
-- Original game developers designed to use the very last zip file to contain the `config/server_info.json` (for updates) and `config/pkg_XXX_YYY.json` (for packages) in order to don't have any issues with not completed downloads.
